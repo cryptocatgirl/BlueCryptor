@@ -14,8 +14,8 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "______Target_Cryptor"
-               BuildableName = "libCryptor.dylib"
+               BlueprintIdentifier = "Cryptor::Cryptor"
+               BuildableName = "Cryptor.framework"
                BlueprintName = "Cryptor"
                ReferencedContainer = "container:Cryptor.xcodeproj">
             </BuildableReference>
@@ -45,8 +45,8 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "______Target_Cryptor"
-            BuildableName = "libCryptor.dylib"
+            BlueprintIdentifier = "Cryptor::Cryptor"
+            BuildableName = "Cryptor.framework"
             BlueprintName = "Cryptor"
             ReferencedContainer = "container:Cryptor.xcodeproj">
          </BuildableReference>
